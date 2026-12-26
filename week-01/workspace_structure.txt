@@ -1,0 +1,6 @@
+ros2_workspace
+├── src
+├── logs
+├── config
+│   └── setup_notes.txt
+└── README.md
